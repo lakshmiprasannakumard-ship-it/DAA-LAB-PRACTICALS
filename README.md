@@ -56,8 +56,13 @@ PRATICAL-8
 Summary:
 BFS (Breadth-First Search) and DFS (Depth-First Search) are graph traversal algorithms used to systematically visit the nodes of a graph. BFS explores the graph level by level using a queue, whereas DFS explores one path as deeply as possible using recursion or a stack. Both algorithms can be implemented efficiently with a time complexity of O(V + E), where V is the number of vertices and E is the number of edges. They are widely used in applications such as path finding, network traversal, and graph analysis.
 
-Pratical-10
+PRATICAL-10
 
 Summary:
 Kruskal's Algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a connected, weighted graph. It connects all vertices with the minimum total edge weight. First, all edges are sorted in ascending order of their weights. Then, the smallest-weight edges are selected one by one without forming cycles. The process continues until all vertices are connected with exactly V-1 edges. It is mainly used in network design, road construction and electrical wiring. The time complexity of Kruskal's Algorithm is O(E log E).
 
+PRATICAL-11
+
+Summary:
+
+The Floyd–Warshall algorithm is an efficient dynamic programming technique used to find the shortest paths between all pairs of vertices in a weighted graph. It checks all possible intermediate vertices to determine the minimum distance between every pair of nodes. The algorithm works with both positive and negative edge weights but does not support negative weight cycles. It updates the distance matrix step by step until the shortest distances are found. Its time complexity is \\(O(V^3)\\), where V represents the number of vertices. This algorithm is useful in network routing, transportation systems, and pathfinding applications. Thus, Floyd–Warshall provides a simple and systematic way to calculate shortest paths between all pairs of vertices.
