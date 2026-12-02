@@ -9,7 +9,7 @@ Conclusion:
 
 The practical was successfully completed, and all the sorting algorithms produced the correct sorted output. Bubble Sort, Selection Sort, and Insertion Sort are simple and suitable for small datasets, but they generally require more time for large datasets. Merge Sort and Quick Sort are more efficient for larger datasets because they use the divide-and-conquer approach. Thus, the practical provided a clear understanding of sorting techniques and the importance of time and space complexity in selecting an appropriate sorting algorithm.
 
- practical-2
+ Practical-2
 
  
 Summary:
@@ -20,7 +20,7 @@ Conclusion:
 
 Linear Search is simple and can be used for any list, but it may take more time for large datasets. Binary Search is generally faster because it reduces the search range in every step, but it requires the list to be sorted. Therefore, Linear Search is suitable for small or unsorted lists, while Binary Search is more efficient for large sorted lists.
 
-   practical-3
+Practical-3
 
    
 Summary 
@@ -64,5 +64,9 @@ Kruskal's Algorithm is a greedy algorithm used to find the Minimum Spanning Tree
 PRATICAL-11
 
 Summary:
-
 The Floyd–Warshall algorithm is an efficient dynamic programming technique used to find the shortest paths between all pairs of vertices in a weighted graph. It checks all possible intermediate vertices to determine the minimum distance between every pair of nodes. The algorithm works with both positive and negative edge weights but does not support negative weight cycles. It updates the distance matrix step by step until the shortest distances are found. Its time complexity is \\(O(V^3)\\), where V represents the number of vertices. This algorithm is useful in network routing, transportation systems, and pathfinding applications. Thus, Floyd–Warshall provides a simple and systematic way to calculate shortest paths between all pairs of vertices.
+
+PRATICAL-12
+
+Summary:
+The Travelling Salesman Problem (TSP) is an important optimization problem used to find the shortest possible route that visits every city exactly once and returns to the starting city. It helps minimize the total travelling distance or cost. TSP can be solved using different techniques such as brute force, dynamic programming, and branch and bound. The problem becomes more complex as the number of cities increases. It has applications in transportation, logistics, delivery services, and route planning. By solving TSP, we can improve efficiency and reduce travel costs. Thus, TSP plays an important role in solving real-world routing and optimization problems.
