@@ -1,4 +1,4 @@
-  Practical-01
+ Practical-01
 
   
 Summary:
@@ -55,6 +55,11 @@ PRATICAL-8
 
 Summary:
 BFS (Breadth-First Search) and DFS (Depth-First Search) are graph traversal algorithms used to systematically visit the nodes of a graph. BFS explores the graph level by level using a queue, whereas DFS explores one path as deeply as possible using recursion or a stack. Both algorithms can be implemented efficiently with a time complexity of O(V + E), where V is the number of vertices and E is the number of edges. They are widely used in applications such as path finding, network traversal, and graph analysis.
+
+PRATICAL-9
+
+Summary:
+Prim's Algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a connected, weighted, undirected graph. It starts from any vertex and repeatedly selects the minimum-weight edge that connects a visited vertex to an unvisited vertex. The process continues until all vertices are connected without forming any cycles. It helps to minimize the total cost of connecting all vertices in a graph. Prim's Algorithm is widely used in network design, road construction, and electrical wiring. It is efficient for finding the minimum spanning tree of weighted graphs. Thus, Prim's Algorithm provides an effective way to connect all vertices with minimum total cost.
 
 PRATICAL-10
 
